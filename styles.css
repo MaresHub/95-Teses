@@ -1,0 +1,422 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --pergaminho: #f4e8d0;
+  --pergaminho-escuro: #d4c4a8;
+  --tinta: #2c1810;
+  --dourado: #b8860b;
+  --dourado-escuro: #8b6914;
+  --selo-vermelho: #8b1a1a;
+  --sombra: rgba(44, 24, 16, 0.3);
+}
+
+body {
+  font-family: "EB Garamond", serif;
+  background: linear-gradient(135deg, #3e2723 0%, #5d4037 50%, #3e2723 100%);
+  color: var(--tinta);
+  line-height: 1.8;
+  position: relative;
+  min-height: 100vh;
+}
+
+.fundo-pergaminho {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(139, 69, 19, 0.03) 2px,
+    rgba(139, 69, 19, 0.03) 4px
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+.cabecalho-principal {
+  background: linear-gradient(
+    180deg,
+    var(--pergaminho-escuro) 0%,
+    var(--pergaminho) 100%
+  );
+  padding: 1.5rem 2rem;
+  text-align: center;
+  border-bottom: 4px solid var(--dourado);
+  box-shadow: 0 10px 30px var(--sombra);
+  position: relative;
+  background-image: radial-gradient(
+      circle at 20% 50%,
+      rgba(139, 69, 19, 0.1) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      circle at 80% 50%,
+      rgba(139, 69, 19, 0.1) 0%,
+      transparent 50%
+    );
+}
+
+.ornamento-topo,
+.ornamento-base {
+  width: 200px;
+  height: 40px;
+  margin: 0 auto 1rem;
+  background: linear-gradient(90deg, transparent, var(--dourado), transparent);
+  position: relative;
+}
+
+.ornamento-topo::before,
+.ornamento-base::before {
+  content: "✦";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2rem;
+  color: var(--dourado-escuro);
+}
+
+.titulo-principal {
+  font-family: "Cinzel", serif;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.linha-titulo {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: var(--tinta);
+  text-shadow: 2px 2px 4px var(--sombra);
+  letter-spacing: 0.1em;
+}
+
+.subtitulo {
+  font-size: 1.2rem;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--dourado-escuro);
+}
+
+.autor {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--selo-vermelho);
+  text-shadow: 1px 1px 3px var(--sombra);
+}
+
+.data {
+  font-size: 1.2rem;
+  color: var(--tinta);
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
+.botao-rolar {
+  margin-top: 1rem;
+  padding: 1rem 2rem;
+  background: var(--dourado);
+  border: 2px solid var(--dourado-escuro);
+  color: var(--tinta);
+  font-family: "Cinzel", serif;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px var(--sombra);
+}
+
+.botao-rolar:hover {
+  background: var(--dourado-escuro);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px var(--sombra);
+}
+
+.conteiner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 4rem 2rem 3rem 2rem;
+  margin-top: 3rem;
+  background: #faf7f0;
+  box-shadow: 0 0 50px var(--sombra);
+  position: relative;
+  z-index: 1;
+}
+
+.introducao {
+  margin-bottom: 3rem;
+  padding: 2rem;
+  background: rgba(212, 196, 168, 0.3);
+  border-left: 4px solid var(--dourado);
+  position: relative;
+}
+
+.letra-iluminada {
+  float: left;
+  font-size: 5rem;
+  line-height: 3.5rem;
+  font-family: "Cinzel", serif;
+  font-weight: 700;
+  color: var(--selo-vermelho);
+  margin-right: 0.5rem;
+  margin-top: 0.2rem;
+  text-shadow: 2px 2px 4px var(--sombra);
+}
+
+.texto-introducao {
+  font-size: 1.1rem;
+  text-align: justify;
+  text-indent: 0;
+}
+
+.teses {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.tese {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.4);
+  border: 1px solid var(--pergaminho-escuro);
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: surgirSubindo 0.6s ease forwards;
+}
+
+.tese:nth-child(odd) {
+  animation-delay: 0.05s;
+}
+
+.tese:hover {
+  background: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 4px 12px var(--sombra);
+  transform: translateX(5px);
+}
+
+@keyframes surgirSubindo {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.numero-tese {
+  font-family: "Cinzel", serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--dourado);
+  text-align: right;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  text-shadow: 1px 1px 2px var(--sombra);
+  min-width: 80px;
+  max-width: 80px;
+  word-break: keep-all;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.texto-tese {
+  font-size: 1.15rem;
+  text-align: justify;
+  line-height: 1.8;
+}
+
+.secao-video {
+  margin-top: 4rem;
+  padding: 3rem 0;
+  text-align: center;
+}
+
+.divisor-ornamento {
+  width: 300px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--dourado), transparent);
+  margin: 0 auto 2rem;
+  position: relative;
+}
+
+.divisor-ornamento::before {
+  content: "✦";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.5rem;
+  color: var(--dourado);
+  background: var(--pergaminho);
+  padding: 0 1rem;
+}
+
+.titulo-secao {
+  font-family: "Cinzel", serif;
+  font-size: 2rem;
+  color: var(--selo-vermelho);
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 3px var(--sombra);
+}
+
+.conteiner-video {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border: 4px solid var(--dourado);
+  box-shadow: 0 8px 20px var(--sombra);
+  background: var(--tinta);
+}
+
+.conteiner-video iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Adicionando estilos para o botão da Bíblia */
+.botao-biblia {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 1rem 2.5rem;
+  background: var(--dourado);
+  border: 2px solid var(--dourado-escuro);
+  color: var(--tinta);
+  font-family: "Cinzel", serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px var(--sombra);
+  border-radius: 4px;
+}
+
+.botao-biblia:hover {
+  background: var(--dourado-escuro);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px var(--sombra);
+}
+
+.rodape {
+  background: linear-gradient(
+    180deg,
+    var(--pergaminho) 0%,
+    var(--pergaminho-escuro) 100%
+  );
+  margin-top: 3rem;
+  padding: 4rem 2rem 3rem 2rem;
+  text-align: center;
+  border-top: 4px solid var(--dourado);
+  box-shadow: 0 -10px 30px var(--sombra);
+  position: relative;
+  z-index: 1;
+}
+
+.ornamento-rodape {
+  width: 150px;
+  height: 30px;
+  margin: 0 auto 1.5rem;
+  background: linear-gradient(90deg, transparent, var(--dourado), transparent);
+  position: relative;
+}
+
+.ornamento-rodape::before {
+  content: "✦";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.5rem;
+  color: var(--dourado-escuro);
+}
+
+.rodape p {
+  font-family: "Cinzel", serif;
+  font-size: 1rem;
+  color: var(--tinta);
+  margin: 0.5rem 0;
+}
+
+.data-rodape {
+  font-style: italic;
+  color: var(--dourado-escuro);
+}
+
+@media (max-width: 768px) {
+  .linha-titulo {
+    font-size: 2.5rem;
+  }
+
+  .autor {
+    font-size: 2rem;
+  }
+
+  .tese {
+    grid-template-columns: 70px 1fr;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .numero-tese {
+    font-size: 1.3rem;
+    min-width: 70px;
+    max-width: 70px;
+  }
+
+  .letra-iluminada {
+    font-size: 4rem;
+    line-height: 3rem;
+  }
+
+  .conteiner {
+    padding: 2rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .linha-titulo {
+    font-size: 2rem;
+  }
+
+  .autor {
+    font-size: 1.5rem;
+  }
+
+  .tese {
+    grid-template-columns: 60px 1fr;
+    gap: 0.8rem;
+    text-align: left;
+  }
+
+  .numero-tese {
+    font-size: 1.1rem;
+    min-width: 60px;
+    max-width: 60px;
+    text-align: right;
+  }
+
+  .texto-tese {
+    font-size: 1rem;
+  }
+}

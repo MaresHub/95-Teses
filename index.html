@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>As 95 Teses de Martinho Lutero - 1517</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="fundo-pergaminho"></div>
+
+    <header class="cabecalho-principal">
+      <div class="ornamento-topo"></div>
+      <h1 class="titulo-principal">
+        <span class="linha-titulo">As 95 Teses</span>
+        <span class="subtitulo">de</span>
+        <span class="autor">Martinho Lutero</span>
+      </h1>
+      <p class="data">Wittenberg, 31 de Outubro de 1517</p>
+      <div class="ornamento-base"></div>
+      <button class="botao-rolar" onclick="rolarParaTeses()">
+        ↓ Ler as Teses ↓
+      </button>
+    </header>
+
+    <main class="conteiner">
+      <section class="introducao">
+        <div class="letra-iluminada">D</div>
+        <p class="texto-introducao">
+          isputa do Doutor Martinho Lutero sobre o Poder e Eficácia das
+          Indulgências. Por amor à verdade e no empenho de elucidá-la,
+          discutir-se-á o seguinte em Wittenberg, sob a presidência do reverendo
+          padre Martinho Lutero, mestre de Artes e de Santa Teologia e professor
+          catedrático desta última, naquela localidade. Por esta razão, ele
+          solicita que os que não puderem estar presentes e debater conosco
+          oralmente o façam por escrito, mesmo que ausentes.
+        </p>
+      </section>
+
+      <section class="teses" id="teses">
+        <div class="tese" data-numero="1">
+          <span class="numero-tese">I</span>
+          <p class="texto-tese">
+            Dizendo nosso Senhor e Mestre Jesus Cristo: "Arrependei-vos...",
+            certamente quer que toda a vida dos seus crentes na terra seja
+            contínuo arrependimento.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="2">
+          <span class="numero-tese">II</span>
+          <p class="texto-tese">
+            E esta expressão não pode e não deve ser interpretada como
+            referindo-se ao sacramento da penitência, isto é, à confissão e
+            satisfação, a cargo do ofício dos sacerdotes.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="3">
+          <span class="numero-tese">III</span>
+          <p class="texto-tese">
+            Todavia não quer que apenas se entenda o arrependimento interno; o
+            arrependimento interno nem mesmo é arrependimento quando não produz
+            toda sorte de modificações da carne.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="4">
+          <span class="numero-tese">IV</span>
+          <p class="texto-tese">
+            Assim sendo, o arrependimento e o pesar, isto é, a verdadeira
+            penitência, perdura enquanto o homem se desagradar de si mesmo, a
+            saber, até a entrada desta para a vida eterna.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="5">
+          <span class="numero-tese">V</span>
+          <p class="texto-tese">
+            O papa não quer e não pode dispensar outras penas, além das que
+            impôs ao seu alvitre ou em acordo com os cânones, que são estatutos
+            papais.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="6">
+          <span class="numero-tese">VI</span>
+          <p class="texto-tese">
+            O papa não pode perdoar dívida senão declarar e confirmar aquilo que
+            Já foi perdoado por Deus; ou então faz nos casos que lhe foram
+            reservados. Nestes casos, se desprezados, a dívida deixaria de ser
+            em absoluto anulada ou perdoada.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="7">
+          <span class="numero-tese">VII</span>
+          <p class="texto-tese">
+            Deus a ninguém perdoa a dívida sem que ao mesmo tempo o subordine,
+            em sincera humildade, ao sacerdote, seu vigário.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="8">
+          <span class="numero-tese">VIII</span>
+          <p class="texto-tese">
+            Cânones penitenciais (canones poenitentiales), que são as ordenanças
+            de prescrição da maneira em que se deve confessar e expiar, apenas
+            são impostas aos vivos, e, de acordo com as mesmas ordenanças, não
+            dizem respeito aos moribundos.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="9">
+          <span class="numero-tese">IX</span>
+          <p class="texto-tese">
+            Eis porque o Espírito Santo nos faz bem mediante o papa, excluído
+            este de todos os seus decretos ou direitos o artigo da morte e da
+            necessidade suprema.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="10">
+          <span class="numero-tese">X</span>
+          <p class="texto-tese">
+            Procedem desajuizadamente e mal os sacerdotes que reservam e impõem
+            aos moribundos penitências canônicas (poenitentias canonicas) ou
+            penitências para o purgatório a fim de ali serem cumpridas.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="11">
+          <span class="numero-tese">XI</span>
+          <p class="texto-tese">
+            Este joio, que é o de se transformar a penitência e satisfação,
+            previstas pelos cânones ou estatutos, em penitência ou penas do
+            purgatório, foi semeado quando os bispos se achavam dormindo.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="12">
+          <span class="numero-tese">XII</span>
+          <p class="texto-tese">
+            Outrora, as penitências canônicas (canonicae poenae), ou seja
+            penitência e satisfação por pecados cometidos, eram impostas, não
+            depois, mas antes da absolvição, com a finalidade de provar a
+            sinceridade do arrependimento e do pesar.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="13">
+          <span class="numero-tese">XIII</span>
+          <p class="texto-tese">
+            Os moribundos tudo satisfazem com a sua morte e estão mortos para o
+            direito canônico, sendo, portanto, dispensados, com justiça, de sua
+            imposição.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="14">
+          <span class="numero-tese">XIV</span>
+          <p class="texto-tese">
+            Piedade ou amor imperfeitos da parte daquele que se acha às portas
+            da morte necessariamente resultam em grande temor; logo, quanto
+            menor o amor, tanto maior o temor.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="15">
+          <span class="numero-tese">XV</span>
+          <p class="texto-tese">
+            Este temor e espanto em si tão só, sem falar de outras cousas,
+            bastam para causar o tormento e o horror do purgatório, pois que se
+            avizinham da angústia do desespero.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="16">
+          <span class="numero-tese">XVI</span>
+          <p class="texto-tese">
+            Inferno, purgatório e céu parecem ser tão diferentes quanto o são um
+            do outro o desespero completo, incompleto ou quase desespero e
+            certeza.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="17">
+          <span class="numero-tese">XVII</span>
+          <p class="texto-tese">
+            Parece que assim como no purgatório diminuem a angústia e o espanto
+            das almas, nelas também deve crescer e aumentar o amor.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="18">
+          <span class="numero-tese">XVIII</span>
+          <p class="texto-tese">
+            Bem assim parece não ter sido provado, nem por boas ações e nem pela
+            Escritura, que as almas no purgatório se encontram fora da
+            possibilidade do mérito ou do crescimento no amor.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="19">
+          <span class="numero-tese">XIX</span>
+          <p class="texto-tese">
+            Ainda parece não ter sido provado que todas as almas do purgatório
+            tenham certeza de sua salvação e não receiem por ela, não obstante
+            nós termos absoluta certeza disto.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="20">
+          <span class="numero-tese">XX</span>
+          <p class="texto-tese">
+            Por isso o papa não quer dizer e nem compreende com as palavras
+            "perdão plenário de todas as penas" que todo o tormento é perdoado,
+            mas as penas por ele impostas.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="21">
+          <span class="numero-tese">XXI</span>
+          <p class="texto-tese">
+            Eis porque erram os apregoadores de indulgências ao afirmarem ser o
+            homem perdoado de todas as penas e salvo mediante a indulgência do
+            papa.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="22">
+          <span class="numero-tese">XXII</span>
+          <p class="texto-tese">
+            Pensa com efeito, o papa nenhuma pena dispensa às almas no
+            purgatório das que segundo os cânones da Igreja deviam ter expiado e
+            pago na presente vida.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="23">
+          <span class="numero-tese">XXIII</span>
+          <p class="texto-tese">
+            Verdade é que se houver qualquer perdão plenário das penas, este
+            apenas será dado aos mais perfeitos, que são muito poucos.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="24">
+          <span class="numero-tese">XXIV</span>
+          <p class="texto-tese">
+            Assim sendo, a maioria do povo é ludibriada com as pomposas
+            promessas do indistinto perdão, impressionando-se o homem singelo
+            com as penas pagas.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="25">
+          <span class="numero-tese">XXV</span>
+          <p class="texto-tese">
+            Exatamente o mesmo poder geral, que o papa tem sobre o purgatório,
+            qualquer bispo e cura d'almas o tem no seu bispado e na sua
+            paróquia, quer de modo especial e quer para com os seus em
+            particular.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="26">
+          <span class="numero-tese">XXVI</span>
+          <p class="texto-tese">
+            O papa faz muito bem em não conceder às almas o perdão em virtude do
+            poder das chaves (ao qual não possui), mas pela ajuda ou em forma de
+            intercessão.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="27">
+          <span class="numero-tese">XXVII</span>
+          <p class="texto-tese">
+            Pregam futilidades humanas quantos alegam que no momento em que a
+            moeda soa ao cair na caixa a alma se vai do purgatório.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="28">
+          <span class="numero-tese">XXVIII</span>
+          <p class="texto-tese">
+            Certo é que no momento em que a moeda soa na caixa vêm o lucro e o
+            amor ao dinheiro cresce e aumenta; a ajuda, porém, ou a intercessão
+            da Igreja tão só correspondem à vontade e ao agrado de Deus.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="29">
+          <span class="numero-tese">XXIX</span>
+          <p class="texto-tese">
+            E quem sabe, se todas as almas do purgatório querem ser libertadas,
+            quando há quem diga o que sucedeu com Santo Severino e Pascoal.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="30">
+          <span class="numero-tese">XXX</span>
+          <p class="texto-tese">
+            Ninguém tem certeza da suficiência do seu arrependimento e pesar
+            verdadeiros; muito menos certeza pode ter de haver alcançado pleno
+            perdão dos seus pecados.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="31">
+          <span class="numero-tese">XXXI</span>
+          <p class="texto-tese">
+            Tão raro como existe alguém que possui arrependimento e, pesar
+            verdadeiros, tão raro também é aquele que verdadeiramente alcança
+            indulgência, sendo bem poucos os que se encontram.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="32">
+          <span class="numero-tese">XXXII</span>
+          <p class="texto-tese">
+            Irão para o diabo juntamente com os seus mestres aqueles que julgam
+            obter certeza de sua salvação mediante breves de indulgência.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="33">
+          <span class="numero-tese">XXXIII</span>
+          <p class="texto-tese">
+            Há que acautelar-se muito e ter cuidado daqueles que dizem: A
+            indulgência do papa é a mais sublime e mais preciosa graça ou dádiva
+            de Deus, pela qual o homem é reconciliado com Deus.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="34">
+          <span class="numero-tese">XXXIV</span>
+          <p class="texto-tese">
+            Tanto assim que a graça da indulgência apenas se refere à pena
+            satisfatória estipulada por homens.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="35">
+          <span class="numero-tese">XXXV</span>
+          <p class="texto-tese">
+            Ensinam de maneira ímpia quantos alegam que aqueles que querem
+            livrar almas do purgatório ou adquirir breves de confissão não
+            necessitam de arrependimento e pesar.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="36">
+          <span class="numero-tese">XXXVI</span>
+          <p class="texto-tese">
+            Todo e qualquer cristão que se arrepende verdadeiramente dos seus
+            pecados, sente pesar por ter pecado, tem pleno perdão da pena e da
+            dívida, perdão esse que lhe pertence mesmo sem breve de indulgência.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="37">
+          <span class="numero-tese">XXXVII</span>
+          <p class="texto-tese">
+            Todo e qualquer cristão verdadeiro, vivo ou morto, é participante de
+            todos os bens de Cristo e da Igreja, dádiva de Deus, mesmo sem breve
+            de indulgência.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="38">
+          <span class="numero-tese">XXXVIII</span>
+          <p class="texto-tese">
+            Entretanto se não deve desprezar o perdão e a distribuição por parte
+            do papa. Pois, conforme declarei, o seu perdão constitui uma
+            declaração do perdão divino.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="39">
+          <span class="numero-tese">XXXIX</span>
+          <p class="texto-tese">
+            É extremamente difícil, mesmo para os mais doutos teólogos, exaltar
+            diante do povo ao mesmo tempo a grande riqueza da indulgência e ao
+            contrário o verdadeiro arrependimento e pesar.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="40">
+          <span class="numero-tese">XL</span>
+          <p class="texto-tese">
+            O verdadeiro arrependimento e pesar buscam e amam o castigo: mas a
+            profusão da indulgência livra das penas e faz com que se as
+            aborreça, pelo menos quando há oportunidade para isso.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="41">
+          <span class="numero-tese">XLI</span>
+          <p class="texto-tese">
+            É necessário pregar cautelosamente sobre a indulgência papal para
+            que o homem singelo não julgue erroneamente ser a indulgência
+            preferível às demais obras de caridade ou melhor do que elas.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="42">
+          <span class="numero-tese">XLII</span>
+          <p class="texto-tese">
+            Deve-se ensinar aos cristãos, não ser pensamento e opinião do papa
+            que a aquisição de indulgência de alguma maneira possa ser comparada
+            com qualquer obra de caridade.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="43">
+          <span class="numero-tese">XLIII</span>
+          <p class="texto-tese">
+            Deve-se ensinar aos cristãos proceder melhor quem dá aos pobres ou
+            empresta aos necessitados do que os que compram indulgências.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="44">
+          <span class="numero-tese">XLIV</span>
+          <p class="texto-tese">
+            É que pela obra de caridade cresce o amor ao próximo e o homem
+            torna-se mais piedoso; pelas indulgências, porém, não se torna
+            melhor senão mais seguro e livre da pena.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="45">
+          <span class="numero-tese">XLV</span>
+          <p class="texto-tese">
+            Deve-se ensinar aos cristãos que aquele que vê seu próximo padecer
+            necessidade e a despeito disto gasta dinheiro com indulgências, não
+            adquire indulgências do papa, mas provoca a ira de Deus.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="46">
+          <span class="numero-tese">XLVI</span>
+          <p class="texto-tese">
+            Deve-se ensinar aos cristãos que, se não tiverem fartura, fiquem com
+            o necessário para a casa e de maneira nenhuma o esbanjem com
+            indulgências.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="47">
+          <span class="numero-tese">XLVII</span>
+          <p class="texto-tese">
+            Deve-se ensinar aos cristãos que, se o papa precisa conceder mais
+            indulgências, mais necessita de uma oração fervorosa do que de
+            dinheiro.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="48">
+          <span class="numero-tese">XLVIII</span>
+          <p class="texto-tese">
+            Deve-se ensinar aos cristãos que, se o papa tivesse conhecimento da
+            traficância dos apregoadores de indulgências, preferiria ver a
+            catedral de São Pedro ser reduzida a cinzas a ser edificada com a
+            pele, a carne e os ossos de suas ovelhas.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="49">
+          <span class="numero-tese">XLIX</span>
+          <p class="texto-tese">
+            Deve-se ensinar aos cristãos que o papa, por dever seu, preferiria
+            distribuir o seu dinheiro aos que em geral são despojados do
+            dinheiro pelos apregoadores de indulgências, vendendo, se necessário
+            fosse, a própria catedral de São Pedro.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="50">
+          <span class="numero-tese">L</span>
+          <p class="texto-tese">
+            Deve-se ensinar aos cristãos que, se o papa tivesse conhecimento da
+            traficância dos apregoadores de indulgências, preferiria ver a
+            catedral de São Pedro ser reduzida a cinzas a ser edificada com a
+            pele, a carne e os ossos de suas ovelhas.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="51">
+          <span class="numero-tese">LI</span>
+          <p class="texto-tese">
+            Deve-se ensinar aos cristãos que o papa, por dever seu, preferiria
+            distribuir o seu dinheiro aos que em geral são despojados do
+            dinheiro pelos apregoadores de indulgências, vendendo, se necessário
+            fosse, a própria catedral de São Pedro.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="52">
+          <span class="numero-tese">LII</span>
+          <p class="texto-tese">
+            Comete-se injustiça contra a Palavra de Deus quando, no mesmo
+            sermão, se consagra tanto ou mais tempo à indulgência do que à
+            pregação da Palavra do Senhor.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="53">
+          <span class="numero-tese">LIII</span>
+          <p class="texto-tese">
+            São inimigos de Cristo e do papa quantos por causa da prédica de
+            indulgências proíbem a Palavra de Deus nas demais igrejas.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="54">
+          <span class="numero-tese">LIV</span>
+          <p class="texto-tese">
+            Esperar ser salvo mediante breves de indulgência é vaidade e
+            mentira, mesmo se o comissário de indulgências, mesmo se o próprio
+            papa oferecesse sua alma como garantia.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="55">
+          <span class="numero-tese">LV</span>
+          <p class="texto-tese">
+            A intenção do papa não pode ser outra do que celebrar a indulgência,
+            que é a causa menor, com um sino, uma pompa e uma cerimônia,
+            enquanto o Evangelho, que é o essencial, importa ser anunciado
+            mediante cem sinos, centenas de pompas e solenidades.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="56">
+          <span class="numero-tese">LVI</span>
+          <p class="texto-tese">
+            Os tesouros da Igreja, dos quais o papa tira e distribui as
+            indulgências, não são bastante mencionados e nem suficientemente
+            conhecido na Igreja de Cristo.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="57">
+          <span class="numero-tese">LVII</span>
+          <p class="texto-tese">
+            Que não são bens temporais, é evidente, porquanto muitos pregadores
+            a estes não distribuem com facilidade, antes os ajuntam.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="58">
+          <span class="numero-tese">LVIII</span>
+          <p class="texto-tese">
+            Tão pouco são os merecimentos de Cristo e dos santos, porquanto
+            estes sempre são eficientes e, independentemente do papa, operam
+            salvação do homem interior e a cruz, a morte e o inferno para o
+            homem exterior.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="59">
+          <span class="numero-tese">LIX</span>
+          <p class="texto-tese">
+            São Lourenço aos pobres chamava tesouros da Igreja, mas no sentido
+            em que a palavra era usada na sua época.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="60">
+          <span class="numero-tese">LX</span>
+          <p class="texto-tese">
+            Afirmamos com boa razão, sem temeridade ou leviandade, que estes
+            tesouros são as chaves da Igreja, a ela dado pelo merecimento de
+            Cristo.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="61">
+          <span class="numero-tese">LXI</span>
+          <p class="texto-tese">
+            Evidente é que para o perdão de penas e para a absolvição em
+            determinados casos o poder do papa por si só basta.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="62">
+          <span class="numero-tese">LXII</span>
+          <p class="texto-tese">
+            O verdadeiro tesouro da Igreja é o santíssimo Evangelho da glória e
+            da graça de Deus.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="63">
+          <span class="numero-tese">LXIII</span>
+          <p class="texto-tese">
+            Este tesouro, porém, é muito desprezado e odiado, porquanto faz com
+            que os primeiros sejam os últimos.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="64">
+          <span class="numero-tese">LXIV</span>
+          <p class="texto-tese">
+            Enquanto isso o tesouro das indulgências é sabiamente o mais
+            apreciado, porquanto faz com que os últimos sejam os primeiros.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="65">
+          <span class="numero-tese">LXV</span>
+          <p class="texto-tese">
+            Por essa razão os tesouros evangélicos outrora foram as redes com
+            que se apanhavam os ricos e abastados.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="66">
+          <span class="numero-tese">LXVI</span>
+          <p class="texto-tese">
+            Os tesouros das indulgências, porém, são as redes com que hoje se
+            apanham as riquezas dos homens.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="67">
+          <span class="numero-tese">LXVII</span>
+          <p class="texto-tese">
+            As indulgências apregoadas pelos seus vendedores como a mais sublime
+            graça decerto assim são consideradas porque lhes trazem grandes
+            proventos.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="68">
+          <span class="numero-tese">LXVIII</span>
+          <p class="texto-tese">
+            Nem por isso semelhante indulgência não deixa de ser a mais ínfima
+            graça comparada com a graça de Deus e a piedade da cruz.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="69">
+          <span class="numero-tese">LXIX</span>
+          <p class="texto-tese">
+            Os bispos e os sacerdotes são obrigados a receber os comissários das
+            indulgências apostólicas com toda a reverência.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="70">
+          <span class="numero-tese">LXX</span>
+          <p class="texto-tese">
+            Entretanto têm muito maior dever de conservar abertos olhos e
+            ouvidos, para que estes comissários, em vez de cumprirem as ordens
+            recebidas do papa, não preguem os seus próprios sonhos.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="71">
+          <span class="numero-tese">LXXI</span>
+          <p class="texto-tese">
+            Aquele, porém, que se insurgir contra as palavras insolentes e
+            arrogantes dos apregoadores de indulgências, seja abençoado.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="72">
+          <span class="numero-tese">LXXII</span>
+          <p class="texto-tese">
+            Quem levanta a sua voz contra a verdade das indulgências papais é
+            excomungado e maldito.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="73">
+          <span class="numero-tese">LXXIII</span>
+          <p class="texto-tese">
+            Da mesma maneira em que o papa usa de justiça ao fulminar com a
+            excomunhão aos que em prejuízo do comércio de indulgências procedem
+            astuciosamente.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="74">
+          <span class="numero-tese">LXXIV</span>
+          <p class="texto-tese">
+            Muito mais deseja atingir com o desfavor e a excomunhão àqueles que,
+            sob o pretexto de indulgência, prejudiquem a santa caridade e a
+            verdade pela sua maneira de agir.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="75">
+          <span class="numero-tese">LXXV</span>
+          <p class="texto-tese">
+            Considerar as indulgências do papa tão poderosas, a ponto de poderem
+            absolver alguém dos pecados, mesmo que (cousa impossível) tivesse
+            desonrado a mãe de Deus, significa ser demente.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="76">
+          <span class="numero-tese">LXXVI</span>
+          <p class="texto-tese">
+            Bem ao contrário, afirmamos que a indulgência do papa nem mesmo o
+            menor pecado venial pode anular o que diz respeito à culpa que
+            constitui.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="77">
+          <span class="numero-tese">LXXVII</span>
+          <p class="texto-tese">
+            Dizer que mesmo São Pedro, se agora fosse papa, não poderia
+            dispensar maior indulgência, significa blasfemar S. Pedro e o papa.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="78">
+          <span class="numero-tese">LXXVIII</span>
+          <p class="texto-tese">
+            Em contrário dizemos que o atual papa, e todos os que o sucederam, é
+            detentor de muito maior indulgência, isto é, o Evangelho, as
+            virtudes o dom de curar, etc., de acordo com o que diz 1Coríntios
+            12.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="79">
+          <span class="numero-tese">LXXIX</span>
+          <p class="texto-tese">
+            Afirmar ter a cruz de indulgências adornada com as armas do papa e
+            colocada na igreja tanto valor como a própria cruz de Cristo, é
+            blasfêmia.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="80">
+          <span class="numero-tese">LXXX</span>
+          <p class="texto-tese">
+            Os bispos, padres e teólogos que consentem em semelhante linguagem
+            diante do povo, terão de prestar contas deste procedimento.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="81">
+          <span class="numero-tese">LXXXI</span>
+          <p class="texto-tese">
+            Semelhante pregação, a enaltecer atrevida e insolentemente a
+            Indulgência, faz com que mesmo a homens doutos é difícil proteger a
+            devida reverência ao papa contra a maledicência e as fortes objeções
+            dos leigos.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="82">
+          <span class="numero-tese">LXXXII</span>
+          <p class="texto-tese">
+            Eis um exemplo: Por que o papa não tira duma só vez todas as almas
+            do purgatório, movido por santíssima caridade e em face da mais
+            premente necessidade das almas, que seria justíssimo motivo para
+            tanto, quando em troca de vil dinheiro para a construção da catedral
+            de S. Pedro, livra um sem número de almas, logo por motivo bastante
+            insignificante?
+          </p>
+        </div>
+
+        <div class="tese" data-numero="83">
+          <span class="numero-tese">LXXXIII</span>
+          <p class="texto-tese">
+            Outrossim: Por que continuam as exéquias e missas de ano em sufrágio
+            das almas dos defuntos e não se devolve o dinheiro recebido para o
+            mesmo fim ou não se permite os doadores busquem de novo os
+            benefícios ou pretendas oferecidos em favor dos mortos, visto ser
+            injusto continuar a rezar pelos já resgatados?
+          </p>
+        </div>
+
+        <div class="tese" data-numero="84">
+          <span class="numero-tese">LXXXIV</span>
+          <p class="texto-tese">
+            Ainda: Que nova piedade de Deus e do papa é esta, que permite a um
+            ímpio e inimigo resgatar uma alma piedosa e agradável a Deus por
+            amor ao dinheiro e não resgatar esta mesma alma piedosa e querida de
+            sua grande necessidade por livre amor e sem paga?
+          </p>
+        </div>
+
+        <div class="tese" data-numero="85">
+          <span class="numero-tese">LXXXV</span>
+          <p class="texto-tese">
+            Ainda: Por que os cânones de penitência, que, de fato, faz muito
+            caducaram e morreram pelo desuso, tornam a ser resgatados mediante
+            dinheiro em forma de indulgência como se continuassem bem vivos e em
+            vigor?
+          </p>
+        </div>
+
+        <div class="tese" data-numero="86">
+          <span class="numero-tese">LXXXVI</span>
+          <p class="texto-tese">
+            Ainda: Por que o papa, cuja fortuna hoje é mais principesca do que a
+            de qualquer Crasso, não prefere edificar a catedral de S. Pedro de
+            seu próprio bolso em vez de o fazer com o dinheiro de fiéis pobres?
+          </p>
+        </div>
+
+        <div class="tese" data-numero="87">
+          <span class="numero-tese">LXXXVII</span>
+          <p class="texto-tese">
+            Ainda: Quê ou que parte concede o papa do dinheiro proveniente de
+            indulgências aos que pela penitência completa assiste o direito à
+            indulgência plenária?
+          </p>
+        </div>
+
+        <div class="tese" data-numero="88">
+          <span class="numero-tese">LXXXVIII</span>
+          <p class="texto-tese">
+            Afinal: Que maior bem poderia receber a Igreja, se o papa, como já o
+            faz, cem vezes ao dia, concedesse a cada fiel semelhante dispensa e
+            participação da indulgência a título gratuito.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="89">
+          <span class="numero-tese">LXXXIX</span>
+          <p class="texto-tese">
+            Visto o papa visar mais a salvação das almas do que o dinheiro, por
+            que revoga os breves de indulgência outrora por ele concedidos, aos
+            quais atribuía as mesmas virtudes?
+          </p>
+        </div>
+
+        <div class="tese" data-numero="90">
+          <span class="numero-tese">XC</span>
+          <p class="texto-tese">
+            Refutar estes argumentos sagazes dos leigos pelo uso da força e não
+            mediante argumentos da lógica, significa entregar a Igreja e o papa
+            a zombaria dos inimigos e desgraçar os cristãos.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="91">
+          <span class="numero-tese">XCI</span>
+          <p class="texto-tese">
+            Se a Indulgência fosse apregoada segundo o espírito e sentido do
+            papa, aqueles receios seriam facilmente desfeitos, nem mesmo teriam
+            surgido.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="92">
+          <span class="numero-tese">XCII</span>
+          <p class="texto-tese">
+            Fora, pois, com todos estes profetas que dizem ao povo de Cristo:
+            Paz! Paz! e não há Paz.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="93">
+          <span class="numero-tese">XCIII</span>
+          <p class="texto-tese">
+            Abençoados sejam, porém, todos os profetas que dizem à grei de
+            Cristo: Cruz! Cruz! e não há cruz.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="94">
+          <span class="numero-tese">XCIV</span>
+          <p class="texto-tese">
+            Admoestem-se os cristãos a que se empenhem em seguir sua Cabeça
+            Cristo através do padecimento, morte e inferno.
+          </p>
+        </div>
+
+        <div class="tese" data-numero="95">
+          <span class="numero-tese">XCV</span>
+          <p class="texto-tese">
+            E assim esperem mais entrar no Reino dos céus através de muitas
+            tribulações do que facilitados diante de consolações infundadas.
+          </p>
+        </div>
+      </section>
+
+      <section class="secao-video">
+        <div class="divisor-ornamento"></div>
+        <h2 class="titulo-secao">Conheça Mais Sobre a Reforma</h2>
+        <div class="conteiner-video">
+          <iframe
+            src="https://www.youtube.com/embed/WW8SlceJvJ8"
+            title="Vídeo sobre Martinho Lutero e a Reforma Protestante"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          >
+          </iframe>
+        </div>
+        <!-- Adicionando botão para ler a Bíblia -->
+        <a href="biblia.html" class="botao-biblia"> 📖 Ler a Bíblia 📖 </a>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <div class="ornamento-rodape"></div>
+      <p>
+        Sola Scriptura • Sola Fide • Sola Gratia • Solus Christus • Soli Deo
+        Gloria
+      </p>
+      <p class="data-rodape">31 de Outubro de 1517 - Wittenberg</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

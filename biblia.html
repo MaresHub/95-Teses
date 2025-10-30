@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bíblia Sagrada</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="style-biblia.css" />
+  </head>
+  <body>
+    <div class="fundo-pergaminho"></div>
+
+    <header class="cabecalho-principal">
+      <div class="ornamento-topo"></div>
+      <h1 class="titulo-principal">
+        <span class="linha-titulo">Bíblia Sagrada</span>
+      </h1>
+      <p class="data">Palavra de Deus</p>
+      <div class="ornamento-base"></div>
+      <a href="index.html" class="botao-voltar">← Voltar às 95 Teses</a>
+    </header>
+
+    <main class="conteiner conteiner-biblia">
+      <section class="secao-livros" id="secao-livros">
+        <div class="categoria-livros">
+          <h2 class="titulo-categoria">Pentateuco</h2>
+          <div class="grade-livros">
+            <button class="botao-livro" data-livro="GEN" data-capitulos="50">
+              Gênesis
+            </button>
+            <button class="botao-livro" data-livro="EXO" data-capitulos="40">
+              Êxodo
+            </button>
+            <button class="botao-livro" data-livro="LEV" data-capitulos="27">
+              Levítico
+            </button>
+            <button class="botao-livro" data-livro="NUM" data-capitulos="36">
+              Números
+            </button>
+            <button class="botao-livro" data-livro="DEU" data-capitulos="34">
+              Deuteronômio
+            </button>
+          </div>
+        </div>
+
+        <div class="categoria-livros">
+          <h2 class="titulo-categoria">Livros Históricos</h2>
+          <div class="grade-livros">
+            <button class="botao-livro" data-livro="JOS" data-capitulos="24">
+              Josué
+            </button>
+            <button class="botao-livro" data-livro="JDG" data-capitulos="21">
+              Juízes
+            </button>
+            <button class="botao-livro" data-livro="RUT" data-capitulos="4">
+              Rute
+            </button>
+            <button class="botao-livro" data-livro="1SA" data-capitulos="31">
+              1 Samuel
+            </button>
+            <button class="botao-livro" data-livro="2SA" data-capitulos="24">
+              2 Samuel
+            </button>
+            <button class="botao-livro" data-livro="1KI" data-capitulos="22">
+              1 Reis
+            </button>
+            <button class="botao-livro" data-livro="2KI" data-capitulos="25">
+              2 Reis
+            </button>
+            <button class="botao-livro" data-livro="1CH" data-capitulos="29">
+              1 Crônicas
+            </button>
+            <button class="botao-livro" data-livro="2CH" data-capitulos="36">
+              2 Crônicas
+            </button>
+            <button class="botao-livro" data-livro="EZR" data-capitulos="10">
+              Esdras
+            </button>
+            <button class="botao-livro" data-livro="NEH" data-capitulos="13">
+              Neemias
+            </button>
+            <button class="botao-livro" data-livro="EST" data-capitulos="10">
+              Ester
+            </button>
+          </div>
+        </div>
+
+        <div class="categoria-livros">
+          <h2 class="titulo-categoria">Livros Poéticos</h2>
+          <div class="grade-livros">
+            <button class="botao-livro" data-livro="JOB" data-capitulos="42">
+              Jó
+            </button>
+            <button class="botao-livro" data-livro="PSA" data-capitulos="150">
+              Salmos
+            </button>
+            <button class="botao-livro" data-livro="PRO" data-capitulos="31">
+              Provérbios
+            </button>
+            <button class="botao-livro" data-livro="ECC" data-capitulos="12">
+              Eclesiastes
+            </button>
+            <button class="botao-livro" data-livro="SNG" data-capitulos="8">
+              Cânticos
+            </button>
+          </div>
+        </div>
+
+        <div class="categoria-livros">
+          <h2 class="titulo-categoria">Profetas Maiores</h2>
+          <div class="grade-livros">
+            <button class="botao-livro" data-livro="ISA" data-capitulos="66">
+              Isaías
+            </button>
+            <button class="botao-livro" data-livro="JER" data-capitulos="52">
+              Jeremias
+            </button>
+            <button class="botao-livro" data-livro="LAM" data-capitulos="5">
+              Lamentações
+            </button>
+            <button class="botao-livro" data-livro="EZK" data-capitulos="48">
+              Ezequiel
+            </button>
+            <button class="botao-livro" data-livro="DAN" data-capitulos="12">
+              Daniel
+            </button>
+          </div>
+        </div>
+
+        <div class="categoria-livros">
+          <h2 class="titulo-categoria">Profetas Menores</h2>
+          <div class="grade-livros">
+            <button class="botao-livro" data-livro="HOS" data-capitulos="14">
+              Oséias
+            </button>
+            <button class="botao-livro" data-livro="JOL" data-capitulos="3">
+              Joel
+            </button>
+            <button class="botao-livro" data-livro="AMO" data-capitulos="9">
+              Amós
+            </button>
+            <button
+              class="botao-livro"
+              data-livro="OBA"
+              data-capitulos="1"
+              data-capitulo-unico="true"
+            >
+              Obadias
+            </button>
+            <button class="botao-livro" data-livro="JON" data-capitulos="4">
+              Jonas
+            </button>
+            <button class="botao-livro" data-livro="MIC" data-capitulos="7">
+              Miquéias
+            </button>
+            <button class="botao-livro" data-livro="NAM" data-capitulos="3">
+              Naum
+            </button>
+            <button class="botao-livro" data-livro="HAB" data-capitulos="3">
+              Habacuque
+            </button>
+            <button class="botao-livro" data-livro="ZEP" data-capitulos="3">
+              Sofonias
+            </button>
+            <button class="botao-livro" data-livro="HAG" data-capitulos="2">
+              Ageu
+            </button>
+            <button class="botao-livro" data-livro="ZEC" data-capitulos="14">
+              Zacarias
+            </button>
+            <button class="botao-livro" data-livro="MAL" data-capitulos="4">
+              Malaquias
+            </button>
+          </div>
+        </div>
+
+        <div class="categoria-livros">
+          <h2 class="titulo-categoria">Evangelhos</h2>
+          <div class="grade-livros">
+            <button class="botao-livro" data-livro="MAT" data-capitulos="28">
+              Mateus
+            </button>
+            <button class="botao-livro" data-livro="MRK" data-capitulos="16">
+              Marcos
+            </button>
+            <button class="botao-livro" data-livro="LUK" data-capitulos="24">
+              Lucas
+            </button>
+            <button class="botao-livro" data-livro="JHN" data-capitulos="21">
+              João
+            </button>
+          </div>
+        </div>
+
+        <div class="categoria-livros">
+          <h2 class="titulo-categoria">Histórico do Novo Testamento</h2>
+          <div class="grade-livros">
+            <button class="botao-livro" data-livro="ACT" data-capitulos="28">
+              Atos
+            </button>
+          </div>
+        </div>
+
+        <div class="categoria-livros">
+          <h2 class="titulo-categoria">Cartas Paulinas</h2>
+          <div class="grade-livros">
+            <button class="botao-livro" data-livro="ROM" data-capitulos="16">
+              Romanos
+            </button>
+            <button class="botao-livro" data-livro="1CO" data-capitulos="16">
+              1 Coríntios
+            </button>
+            <button class="botao-livro" data-livro="2CO" data-capitulos="13">
+              2 Coríntios
+            </button>
+            <button class="botao-livro" data-livro="GAL" data-capitulos="6">
+              Gálatas
+            </button>
+            <button class="botao-livro" data-livro="EPH" data-capitulos="6">
+              Efésios
+            </button>
+            <button class="botao-livro" data-livro="PHP" data-capitulos="4">
+              Filipenses
+            </button>
+            <button class="botao-livro" data-livro="COL" data-capitulos="4">
+              Colossenses
+            </button>
+            <button class="botao-livro" data-livro="1TH" data-capitulos="5">
+              1 Tessalonicenses
+            </button>
+            <button class="botao-livro" data-livro="2TH" data-capitulos="3">
+              2 Tessalonicenses
+            </button>
+            <button class="botao-livro" data-livro="1TI" data-capitulos="6">
+              1 Timóteo
+            </button>
+            <button class="botao-livro" data-livro="2TI" data-capitulos="4">
+              2 Timóteo
+            </button>
+            <button class="botao-livro" data-livro="TIT" data-capitulos="3">
+              Tito
+            </button>
+            <button
+              class="botao-livro"
+              data-livro="PHM"
+              data-capitulos="1"
+              data-capitulo-unico="true"
+            >
+              Filemom
+            </button>
+          </div>
+        </div>
+
+        <div class="categoria-livros">
+          <h2 class="titulo-categoria">Cartas Gerais</h2>
+          <div class="grade-livros">
+            <button class="botao-livro" data-livro="HEB" data-capitulos="13">
+              Hebreus
+            </button>
+            <button class="botao-livro" data-livro="JAS" data-capitulos="5">
+              Tiago
+            </button>
+            <button class="botao-livro" data-livro="1PE" data-capitulos="5">
+              1 Pedro
+            </button>
+            <button class="botao-livro" data-livro="2PE" data-capitulos="3">
+              2 Pedro
+            </button>
+            <button class="botao-livro" data-livro="1JN" data-capitulos="5">
+              1 João
+            </button>
+            <button
+              class="botao-livro"
+              data-livro="2JN"
+              data-capitulos="1"
+              data-capitulo-unico="true"
+            >
+              2 João
+            </button>
+            <button
+              class="botao-livro"
+              data-livro="3JN"
+              data-capitulos="1"
+              data-capitulo-unico="true"
+            >
+              3 João
+            </button>
+            <button
+              class="botao-livro"
+              data-livro="JUD"
+              data-capitulos="1"
+              data-capitulo-unico="true"
+            >
+              Judas
+            </button>
+          </div>
+        </div>
+
+        <div class="categoria-livros">
+          <h2 class="titulo-categoria">Profecia</h2>
+          <div class="grade-livros">
+            <button class="botao-livro" data-livro="REV" data-capitulos="22">
+              Apocalipse
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="secao-leitura" id="secao-leitura" style="display: none">
+        <button class="botao-voltar-livros" id="botao-voltar-livros">
+          ← Voltar aos Livros
+        </button>
+        <div class="cabecalho-leitura">
+          <h2 class="titulo-livro-atual" id="titulo-livro-atual"></h2>
+          <div class="controles-navegacao">
+            <button class="botao-navegacao" id="botao-capitulo-anterior">
+              ← Capítulo Anterior
+            </button>
+            <select class="seletor-capitulo" id="seletor-capitulo"></select>
+            <button class="botao-navegacao" id="botao-proximo-capitulo">
+              Próximo Capítulo →
+            </button>
+          </div>
+        </div>
+        <div class="conteudo-capitulo" id="conteudo-capitulo">
+          <div class="carregando">Carregando...</div>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="modal-selecao">
+      <div class="conteudo-modal">
+        <button class="botao-fechar-modal" id="botao-fechar-modal">×</button>
+        <h2 class="titulo-modal" id="titulo-modal"></h2>
+
+        <div class="grupo-selecao">
+          <label for="seletor-versao">Versão da Bíblia:</label>
+          <select id="seletor-versao" class="seletor-modal">
+            <option value="almeida">
+              João Ferreira de Almeida (Português)
+            </option>
+            <option value="web">World English Bible (Inglês)</option>
+            <option value="kjv">King James Version (Inglês)</option>
+          </select>
+        </div>
+
+        <div class="grupo-selecao">
+          <label for="seletor-capitulo-modal">Capítulo:</label>
+          <select id="seletor-capitulo-modal" class="seletor-modal"></select>
+        </div>
+
+        <button class="botao-confirmar" id="botao-confirmar">
+          Ler Capítulo
+        </button>
+      </div>
+    </div>
+
+    <footer class="rodape">
+      <div class="ornamento-rodape"></div>
+      <p>Sola Scriptura • A Palavra de Deus é Viva e Eficaz</p>
+    </footer>
+
+    <script src="script-biblia.js"></script>
+  </body>
+</html>

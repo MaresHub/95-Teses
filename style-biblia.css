@@ -1,0 +1,338 @@
+.conteiner-biblia {
+  min-height: 70vh;
+}
+
+.botao-voltar {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.8rem 1.5rem;
+  background: var(--pergaminho-escuro);
+  border: 2px solid var(--dourado-escuro);
+  color: var(--tinta);
+  font-family: "Cinzel", serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px var(--sombra);
+  border-radius: 4px;
+}
+
+.botao-voltar:hover {
+  background: var(--dourado);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px var(--sombra);
+}
+
+.categoria-livros {
+  margin-bottom: 3rem;
+}
+
+.titulo-categoria {
+  font-family: "Cinzel", serif;
+  font-size: 1.8rem;
+  color: var(--selo-vermelho);
+  margin-bottom: 1.5rem;
+  text-align: center;
+  text-shadow: 1px 1px 3px var(--sombra);
+  border-bottom: 2px solid var(--dourado);
+  padding-bottom: 0.5rem;
+}
+
+.grade-livros {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.botao-livro {
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.6);
+  border: 2px solid var(--dourado);
+  color: var(--tinta);
+  font-family: "EB Garamond", serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px var(--sombra);
+  border-radius: 4px;
+}
+
+.botao-livro:hover {
+  background: var(--dourado);
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px var(--sombra);
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal.ativo {
+  display: flex;
+}
+
+.conteudo-modal {
+  background: var(--pergaminho);
+  padding: 2rem;
+  border-radius: 8px;
+  border: 4px solid var(--dourado);
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  position: relative;
+}
+
+.botao-fechar-modal {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background: transparent;
+  border: none;
+  font-size: 2rem;
+  color: var(--tinta);
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.botao-fechar-modal:hover {
+  color: var(--selo-vermelho);
+  transform: scale(1.2);
+}
+
+.titulo-modal {
+  font-family: "Cinzel", serif;
+  font-size: 1.5rem;
+  color: var(--selo-vermelho);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.grupo-selecao {
+  margin-bottom: 1.5rem;
+}
+
+.grupo-selecao label {
+  display: block;
+  font-family: "Cinzel", serif;
+  font-size: 1rem;
+  color: var(--tinta);
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.seletor-modal {
+  width: 100%;
+  padding: 0.8rem;
+  font-family: "EB Garamond", serif;
+  font-size: 1rem;
+  border: 2px solid var(--dourado);
+  background: white;
+  color: var(--tinta);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.botao-confirmar {
+  width: 100%;
+  padding: 1rem;
+  background: var(--dourado);
+  border: 2px solid var(--dourado-escuro);
+  color: var(--tinta);
+  font-family: "Cinzel", serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px var(--sombra);
+  border-radius: 4px;
+  margin-top: 1rem;
+}
+
+.botao-confirmar:hover {
+  background: var(--dourado-escuro);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px var(--sombra);
+}
+
+.secao-leitura {
+  animation: surgirSubindo 0.5s ease;
+}
+
+.botao-voltar-livros {
+  margin-bottom: 2rem;
+  padding: 0.8rem 1.5rem;
+  background: var(--pergaminho-escuro);
+  border: 2px solid var(--dourado-escuro);
+  color: var(--tinta);
+  font-family: "Cinzel", serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px var(--sombra);
+  border-radius: 4px;
+}
+
+.botao-voltar-livros:hover {
+  background: var(--dourado);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px var(--sombra);
+}
+
+.cabecalho-leitura {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.titulo-livro-atual {
+  font-family: "Cinzel", serif;
+  font-size: 2rem;
+  color: var(--selo-vermelho);
+  margin-bottom: 1.5rem;
+  text-shadow: 1px 1px 3px var(--sombra);
+}
+
+.controles-navegacao {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.botao-navegacao {
+  padding: 0.8rem 1.5rem;
+  background: var(--dourado);
+  border: 2px solid var(--dourado-escuro);
+  color: var(--tinta);
+  font-family: "Cinzel", serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px var(--sombra);
+  border-radius: 4px;
+}
+
+.botao-navegacao:hover:not(:disabled) {
+  background: var(--dourado-escuro);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px var(--sombra);
+}
+
+.botao-navegacao:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.seletor-capitulo {
+  padding: 0.8rem;
+  font-family: "EB Garamond", serif;
+  font-size: 1rem;
+  border: 2px solid var(--dourado);
+  background: white;
+  color: var(--tinta);
+  border-radius: 4px;
+  cursor: pointer;
+  min-width: 150px;
+}
+
+.conteudo-capitulo {
+  background: rgba(255, 255, 255, 0.6);
+  padding: 2rem;
+  border: 2px solid var(--dourado);
+  border-radius: 4px;
+  box-shadow: 0 4px 12px var(--sombra);
+}
+
+.carregando {
+  text-align: center;
+  font-size: 1.2rem;
+  color: var(--tinta);
+  padding: 3rem;
+}
+
+.versiculo {
+  margin-bottom: 1rem;
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+.numero-versiculo {
+  font-family: "Cinzel", serif;
+  font-weight: 700;
+  color: var(--dourado-escuro);
+  margin-right: 0.5rem;
+  font-size: 0.9rem;
+  vertical-align: super;
+}
+
+.texto-versiculo {
+  color: var(--tinta);
+}
+
+.erro-carregamento {
+  text-align: center;
+  color: var(--selo-vermelho);
+  font-size: 1.2rem;
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .grade-livros {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 0.8rem;
+  }
+
+  .botao-livro {
+    padding: 0.8rem;
+    font-size: 1rem;
+  }
+
+  .controles-navegacao {
+    flex-direction: column;
+  }
+
+  .botao-navegacao {
+    width: 100%;
+  }
+
+  .conteudo-modal {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .titulo-categoria {
+    font-size: 1.4rem;
+  }
+
+  .grade-livros {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  }
+
+  .conteudo-capitulo {
+    padding: 1rem;
+  }
+
+  .versiculo {
+    font-size: 1rem;
+  }
+}
